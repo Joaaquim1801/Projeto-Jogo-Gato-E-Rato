@@ -4,3 +4,11 @@
 
 # Claude Code (config local)
 .claude/settings.local.json
+# Ponte Python
+controller/bridge/.venv/
+controller/bridge/__pycache__/
+*.pyc
+
+# Firmware ESP32
+controller/firmware/.pio/
+controller/firmware/build/
